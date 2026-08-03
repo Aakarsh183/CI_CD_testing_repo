@@ -1,4 +1,4 @@
-from src.math_operations import add,sub
+from src.math_operations import add,sub, mul
 
 def test_add():
     assert add(2,3)==5
@@ -9,3 +9,8 @@ def test_sub():
     assert sub(4,3)==1
     assert sub(3,3)==0
     assert sub(2,3)==-1
+
+def test_mul():
+    assert mul(6,6) == 36
+    assert mul(6,7) == 42
+
